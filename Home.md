@@ -17,3 +17,7 @@ It is connected to the home network via wifi, behind a firewall, and sends data 
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/SystemArchitecture.jpg)
 
 # BUILDING THE ENCLOSURE
+Building the enclosure was a simple process.  The required components for this were available at local Home Depot.
+
+* 2 inch NIP pipe
+* LDR Industries 2 in Black Iron Cap 310 CA 2
