@@ -3,6 +3,9 @@ Welcome to the oiltankmonitor wiki!
 # INTRODUCTION
 I wanted to check my heating oil tank from anywhere and anytime and not worry about running to the basement to check oil level. I also wanted to prevent middle-of-the-night run-outs, especially during cold weather.  This enables me to track heating oil usage by the hour, quarter hour, whatever data capture frequency I wish.  I can now know how much oil burned exactly throughout the day, and adjust the thermostat to conserve fuel. The website showing current oil level in the tank and and initial analytics page are located at http://myoilguage.com
 
+Currently the raspberry pi sits on top of a glove.  This provides cushioning, and simple insulation from the tank as to prevent shorting the pi.
+It is connected to the home network via wifi, behind a firewall, and sends data whenever a measurement is taken to the web server that stores the operational database.
+
 
 ## Future:
 * Improved dashboard analytics
