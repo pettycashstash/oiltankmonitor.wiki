@@ -6,6 +6,8 @@ I wanted to check my heating oil tank from anywhere and anytime and not worry ab
 Currently the raspberry pi sits on top of a glove.  This provides cushioning, and simple insulation from the tank as to prevent shorting the pi.
 It is connected to the home network via wifi, behind a firewall, and sends data whenever a measurement is taken to the web server that stores the operational database.
 
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/rasp_pi_oiltank.jpg)
+
 
 ## Future:
 * Improved dashboard analytics
