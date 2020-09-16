@@ -7,3 +7,4 @@ I wanted to check my heating oil tank from anywhere and anytime and not worry ab
 * Improved alerting - Receive an e-mail notification when the level reaches ½ tank, 1/3 tank etc.
 
 # SYSTEM ARCHITECTURE
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/SystemArchitecture.jpg)
