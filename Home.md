@@ -42,4 +42,4 @@ The required components for this were available at local Home Depot.
 * 1/4" Metal Drill Bit
 * 5/8" Metal Drill Bit
 * Sheet Metal Snips
-* 
+* Bench Drill or Hand Drill
