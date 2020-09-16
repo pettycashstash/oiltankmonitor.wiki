@@ -5,3 +5,5 @@ I wanted to check my heating oil tank from anywhere and anytime and not worry ab
 ## Future:
 * Improved dashboard analytics
 * Improved alerting - Receive an e-mail notification when the level reaches ½ tank, 1/3 tank etc.
+
+# SYSTEM ARCHITECTURE
