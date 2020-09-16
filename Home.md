@@ -48,6 +48,8 @@ The required components for this were available at local Home Depot.
 * Bench Drill or Hand Drill
 * thin permanent marker
 ## The Process
+Note : you may need a Special Adapter if your tank has  for Tanks with 1.5″ NPT Fittings.
+
 * Use sensor to draw the outline of the sensor and required sensor holes on the jar lid.
 * Use the 5/8" Drill bit to drill the holes for the Sensor to fit in.
 * Use 2" pipe to draw the outline of the pipe on the jar lid.
