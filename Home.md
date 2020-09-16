@@ -8,3 +8,5 @@ I wanted to check my heating oil tank from anywhere and anytime and not worry ab
 
 # SYSTEM ARCHITECTURE
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/SystemArchitecture.jpg)
+
+# BUILDING THE ENCLOSURE
