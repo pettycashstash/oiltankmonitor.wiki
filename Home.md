@@ -1,7 +1,9 @@
 Welcome to the oiltankmonitor wiki!
 
 # INTRODUCTION
-I wanted to check my heating oil tank from anywhere and anytime and not worry about running to the basement to check oil level. I also wanted to prevent middle-of-the-night run-outs, especially during cold weather.  This enables me to track heating oil usage by the hour, quarter hour, whatever data capture frequency I wish.  I can now know how much oil burned exactly throughout the day, and adjust the thermostat to conserve fuel. 
+I wanted to check my heating oil tank from anywhere and anytime and not worry about running to the basement to check oil level. I also wanted to prevent middle-of-the-night run-outs, especially during cold weather.  This enables me to track heating oil usage by the hour, quarter hour, whatever data capture frequency I wish.  I can now know how much oil burned exactly throughout the day, and adjust the thermostat to conserve fuel. The website and and initial analytics page are located at http://myoilguage.com
+
+
 ## Future:
 * Improved dashboard analytics
 * Improved alerting - Receive an e-mail notification when the level reaches ½ tank, 1/3 tank etc.
