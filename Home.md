@@ -63,4 +63,4 @@ here's what it should look like
 * run your wires through the 1/4" hole one by one, and connect them to the sensor.
 * Push the lid into the cap gently, and ensure it is a snug fit and that both the sending and receiving sensor have are at the same depth from bottom of cap.
 * screw in the 2" pipe into the cap by hand.  you can tighten it with a tool of choice when you install it on your tank.
- 
+ # RASPBERRY PI AND SENSOR WIRING DIAGRAM
