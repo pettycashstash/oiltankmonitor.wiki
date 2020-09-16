@@ -46,3 +46,9 @@ The required components for this were available at local Home Depot.
 * 5/8" Metal Drill Bit
 * Sheet Metal Snips
 * Bench Drill or Hand Drill
+* thin permanent marker
+## The Process
+* Use sensor to draw the outline of the sensor and required sensor holes on the jar lid.
+* Use the 5/8" Drill bit to drill the holes for the Sensor to fit in.
+* Use 2" pipe to draw the outline of the pipe on the jar lid.
+* Cut out the 2" outline of the pipe, with the holes centered.  I practice on plastic 1st.
