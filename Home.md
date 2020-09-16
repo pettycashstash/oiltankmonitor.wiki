@@ -26,3 +26,7 @@ Building the enclosure was a simple process.  The required components for this w
 * LDR Industries 2 in Black Iron Cap 310 CA 2 @ $5.86 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-Black-Iron-Cap-310-CA-2/100157971)
 
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/iron%20cap.jpg)
+## Required Tools
+* 1/4" Metal Drill Bit
+* 5/8" Metal Drill Bit
+* 
