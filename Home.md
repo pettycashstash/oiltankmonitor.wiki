@@ -52,3 +52,5 @@ The required components for this were available at local Home Depot.
 * Use the 5/8" Drill bit to drill the holes for the Sensor to fit in.
 * Use 2" pipe to draw the outline of the pipe on the jar lid.
 * Cut out the 2" outline of the pipe, with the holes centered.  I practiced on plastic 1st.
+here's what it should look like
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/jar%20lid.jpg)
