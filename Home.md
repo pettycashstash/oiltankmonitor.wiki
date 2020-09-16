@@ -68,5 +68,12 @@ here's what it should look like
 
 ![HC-SR04 wired up to a Raspberry Pi](https://cdn-learn.adafruit.com/assets/assets/000/085/304/medium640/adafruit_products_HC-SR04_RasPi_bb.png?1575482962)
 
+* Pi 5v to sensor VCC
+* Pi D5 to sensor trig
+* Pi D6 to 10k resistor - other side to GND
+* Sensor echo to 10k resistor - other side to D6
+* Pi GND to breadboard ground rail
+* Sensor GND to breadboard ground rail
+The HC-SR04 requires a voltage divider to allow the sensor 5V logic to work with 3V logic.
 
 
