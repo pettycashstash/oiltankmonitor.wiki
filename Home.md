@@ -34,7 +34,7 @@ The required components for this were available at local Home Depot.
 * 100% Silicone Tube from Home Depot
 * Pipe thread sealer from Home Depot
 * and of course the sensor itself, and two 10K resistors
- ![](https://cdn-shop.adafruit.com/970x728/3942-02.jpg)
+![HC-SR04 Ultrasonic Sonar Distance Sensor + 2 x 10K resistors](https://cdn-shop.adafruit.com/1200x900/3942-03.jpg)
 
 
 ## Required Tools
