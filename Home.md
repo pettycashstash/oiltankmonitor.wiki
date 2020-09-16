@@ -10,6 +10,7 @@ It is connected to the home network via wifi, behind a firewall, and sends data 
 
 
 ## Future:
+As time allows, I will continue to improve code. Currently I'm planning on the following:
 * Improved dashboard analytics
 * Improved alerting - Receive an e-mail notification when the level reaches ½ tank, 1/3 tank etc.
 
