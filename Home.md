@@ -52,7 +52,7 @@ Note : you may need a Special Adapter if your tank has  for Tanks with 1.5″ NP
 
 **Safety 1st: Whenever drilling or cutting ensure to you proper personal safety equipment ( gloves, and eye protection )**
 
-* Use sensor to draw the outline of the sensor and required sensor holes on the jar lid.
+* Use marker to draw the outline of the sensor and required sensor holes on the jar lid.
 * Use the 5/8" Drill bit to drill the holes for the Sensor to fit in.
 * Use 2" pipe to draw the outline of the pipe on the jar lid.
 * Cut out the 2" outline of the pipe, with the holes centered.  I practiced on plastic 1st.
