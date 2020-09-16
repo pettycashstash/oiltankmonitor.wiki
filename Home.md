@@ -36,6 +36,7 @@ The required components for this were available at local Home Depot.
 * Jumper Wires from [Adafruit](https://www.adafruit.com/product/1953)
 * and of course the sensor itself, and two 10K resistors from [Adafruit ](https://www.adafruit.com/product/3942)
 ![HC-SR04 Ultrasonic Sonar Distance Sensor + 2 x 10K resistors](https://cdn-shop.adafruit.com/1200x900/3942-03.jpg)
+* last but not least, Jar lid from your favorite jam.
 
 
 ## Required Tools
