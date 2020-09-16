@@ -26,7 +26,9 @@ The required components for this were available at local Home Depot.
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/2%20inch%20NIP%20steel%20nipple.jpg) 
 
 * LDR Industries 2 in Black Iron Cap 310 CA 2 @ $5.86 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-Black-Iron-Cap-310-CA-2/100157971)
+
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/iron%20cap.jpg)
+
 * 100% Silicone Tube from Home Depot
 * Pipe thread sealer from Home Depot
 
