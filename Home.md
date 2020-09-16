@@ -64,9 +64,7 @@ here's what it should look like
 * Push the lid into the cap gently, and ensure it is a snug fit and that both the sending and receiving sensor have are at the same depth from bottom of cap.
 * screw in the 2" pipe into the cap by hand.  you can tighten it with a tool of choice when you install it on your tank.
  # RASPBERRY PI AND SENSOR WIRING DIAGRAM
-
-[https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/python-circuitpython](Adafruit Ultrasonic Circuit Diagrams) 
-
+[Adafruit Circuit Diagram Examples](https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/python-circuitpython)
 
 
 
