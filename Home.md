@@ -67,6 +67,6 @@ here's what it should look like
 
 [https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/python-circuitpython](Adafruit Ultrasonic Circuit Diagrams) 
 
-![HC-SR04 wired up to a Raspberry Pi](https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/python-circuitpython)
+
 
 
