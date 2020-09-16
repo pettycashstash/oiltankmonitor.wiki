@@ -19,7 +19,8 @@ It is connected to the home network via wifi, behind a firewall, and sends data 
 # BUILDING THE ENCLOSURE
 Building the enclosure was a simple process.  The required components for this were available at local Home Depot.
 
-* 2 inch NIP pipe @ $3.30 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-x-Close-Black-Steel-Nipple-300-2XCL/202310599)  
+* 2 inch NIP pipe @ $3.30 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-x-Close-Black-Steel-Nipple-300-2XCL/202310599) 
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/2%20inch%20NIP%20steel%20nipple.jpg) 
 
 * LDR Industries 2 in Black Iron Cap 310 CA 2 @ $5.86 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-Black-Iron-Cap-310-CA-2/100157971)
 
