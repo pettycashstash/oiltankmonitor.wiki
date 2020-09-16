@@ -49,6 +49,7 @@ The required components for this were available at local Home Depot.
 * thin permanent marker
 ## The Process
 Note : you may need a Special Adapter if your tank has  for Tanks with 1.5″ NPT Fittings.
+**Safety 1st: Whenever drilling or cutting ensure to you proper personal safety equipment ( gloves, and eye protection )**
 
 * Use sensor to draw the outline of the sensor and required sensor holes on the jar lid.
 * Use the 5/8" Drill bit to drill the holes for the Sensor to fit in.
@@ -56,3 +57,5 @@ Note : you may need a Special Adapter if your tank has  for Tanks with 1.5″ NP
 * Cut out the 2" outline of the pipe, with the holes centered.  I practiced on plastic 1st.
 here's what it should look like
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/jar%20lid.jpg)
+* you can now gently fit the sensor into the prepared jar lid cover.
+* next, used the 1/4" drill bit to drill a hole in 
