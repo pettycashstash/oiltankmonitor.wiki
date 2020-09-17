@@ -66,6 +66,7 @@ here's what it should look like
 * fill the hole on top of the cap with 100% silicone
 * at this point you can fit your enclosure(sensor included) to the tank.  It should look like this.  
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/sensor%20on%20tank1.jpg)
+* remove it again after fitting if you plan to solder and use heat shrink tubing.  
   
  # RASPBERRY PI AND SENSOR WIRING DIAGRAM
 [Adafruit Circuit Diagram Examples](https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/python-circuitpython)
