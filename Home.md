@@ -84,5 +84,5 @@ I ended up removing the breakout board, and soldered the resistors to the wires,
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/wiring.jpg)
 
 I also used heat shrink tubing to insulate the resistors and prevent any shorts.
-
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/rasp_pi_oiltank%20(1).jpg)
 
