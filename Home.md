@@ -64,7 +64,7 @@ here's what it should look like
 * Push the lid into the cap gently, and ensure it is a snug fit and that both the sending and receiving sensor have are at the same depth from bottom of cap.
 * screw in the 2" pipe into the cap by hand.  This will secure the jar lid cut out and sensor in place inside the cap.  You can tighten it with a tool of choice when you install it on your tank, but don't overdo it as not to crush the sensor circuitry.
 * at this point you can fit your enclosure(sensor included) to the tank.  It should look like this
-
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/sensor%20on%20tank1.jpg)
   
  # RASPBERRY PI AND SENSOR WIRING DIAGRAM
 [Adafruit Circuit Diagram Examples](https://learn.adafruit.com/ultrasonic-sonar-distance-sensors/python-circuitpython)
