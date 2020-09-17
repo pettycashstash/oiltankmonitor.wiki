@@ -27,7 +27,7 @@ The required components for this were available at local Home Depot.
 
 * 2 inch NTP pipe @ $5.56 from [Supply House](https://www.supplyhouse.com/Bluefin-SLN200-300-2-x-3-Stainless-Steel-Nipple) 
 
-![](https://github.com/pettycashstash/oiltankmonitor/blob/master/2%20inch%20NIP%20steel%20nipple.jpg) 
+![](https://s3.amazonaws.com/s3.supplyhouse.com/images/products/zoom/sln200-300-2.jpg) 
 
 * LDR Industries 2 in Black Iron Cap 310 CA 2 @ $5.86 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-Black-Iron-Cap-310-CA-2/100157971)
 
