@@ -1,4 +1,4 @@
-# Using Raspberry Pi 3B+ as a Oil Tank Monitoring Solution
+# Using Raspberry Pi 3B+ as an Oil Tank Monitoring Solution
 
 ***
 
