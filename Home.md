@@ -83,4 +83,6 @@ The HC-SR04 requires a voltage divider to allow the sensor 5V logic to work with
 I ended up removing the breakout board, and soldered the resistors to the wires, following the circuit map.
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/wiring.jpg)
 
+I also used heat shrink tubing to insulate the resistors and prevent any shorts.
+
 
