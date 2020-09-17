@@ -80,4 +80,7 @@ here's what it should look like
 * Sensor GND to breadboard ground rail
 The HC-SR04 requires a voltage divider to allow the sensor 5V logic to work with 3V logic.
 
+I ended up removing the breakout board, and soldered the resistors to the wires, following the circuit map.
+![](https://github.com/pettycashstash/oiltankmonitor/blob/master/wiring.jpg)
+
 
