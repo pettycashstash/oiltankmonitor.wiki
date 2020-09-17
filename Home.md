@@ -25,7 +25,7 @@ Building the enclosure was a simple process.
 ## Required components
 The required components for this were available at local Home Depot.
 
-* 2 inch NIP pipe @ $3.30 from [Home Depot](https://www.homedepot.com/p/LDR-Industries-2-in-x-Close-Black-Steel-Nipple-300-2XCL/202310599) 
+* 2 inch NTP pipe @ $5.56 from [Supply House](https://www.supplyhouse.com/Bluefin-SLN200-300-2-x-3-Stainless-Steel-Nipple) 
 
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/2%20inch%20NIP%20steel%20nipple.jpg) 
 
