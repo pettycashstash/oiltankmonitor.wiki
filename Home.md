@@ -62,8 +62,9 @@ here's what it should look like
 * next, use the 1/4" drill bit to drill a hole in cast iron cap.
 * run your wires through the 1/4" hole one by one, and connect them to the sensor.
 * Push the lid into the cap gently, and ensure it is a snug fit and that both the sending and receiving sensor have are at the same depth from bottom of cap.
-* screw in the 2" pipe into the cap by hand.  This will secure the jar lid cut out and sensor in place inside the cap.  You can tighten it with a tool of choice when you install it on your tank, but don't overdo it as not to crush the sensor circuitry.
-* at this point you can fit your enclosure(sensor included) to the tank.  It should look like this
+* screw in the 2" pipe into the cap by hand.  This will secure the jar lid cut out and sensor in place inside the cap.  You can tighten it with a tool of choice when you install it on your tank, but don't overdo it as not to crush the sensor circuitry.\
+* fill the hole on top of the cap with 100% silicone
+* at this point you can fit your enclosure(sensor included) to the tank.  It should look like this.  
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/sensor%20on%20tank1.jpg)
   
  # RASPBERRY PI AND SENSOR WIRING DIAGRAM
