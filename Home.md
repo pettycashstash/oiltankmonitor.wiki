@@ -88,3 +88,6 @@ I also used heat shrink tubing to insulate the resistors and prevent any shorts.
 ![](https://github.com/pettycashstash/oiltankmonitor/blob/master/rasp_pi_oiltank%20(1).jpg)
 # Sensor Calibration
 The sensor was calibrated by dipping copper pipe in the tank opening and getting an exact measurement of oil in tank. In addition this allowed for measuring the exact  distance of sensor from bottom of tank.
+
+# The Math
+Having built the enclosure it was time to code something up.  I recruited my rising 9th grader and had her figure out how to determine volume based on tank size and measurement data.
